@@ -57,6 +57,7 @@ in
       texliveFull
       gnupg
       discord
+      inkscape
     ];
   };
 }
