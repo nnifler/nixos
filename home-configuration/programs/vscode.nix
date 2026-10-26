@@ -12,17 +12,19 @@
       profiles.default = {
         extensions = with pkgs.vscode-marketplace; [
           jnoortheen.nix-ide
-          pkief.material-icon-theme
           dnut.rewrap-revived
           james-yu.latex-workshop
+          catppuccin.catppuccin-vsc-icons
         ];
         userSettings = {
           "editor.rulers" = [ 80 ];
           "editor.formatOnSave" = true;
-          "workbench.iconTheme" = "material-icon-theme";
+          "workbench.iconTheme" = "catppuccin-mocha";
           "explorer.confirmDragAndDrop" = false;
           "workbench.colorTheme" = "Dark Modern";
           "nix.enableLanguageServer" = true;
+          "editor.inlayHints.enabled" = "offUnlessPressed";
+          "editor.tokenColorCustomizations"."comments" = "#999999";
         };
       };
     };
