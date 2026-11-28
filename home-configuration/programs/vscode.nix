@@ -25,6 +25,8 @@
           "nix.enableLanguageServer" = true;
           "editor.inlayHints.enabled" = "offUnlessPressed";
           "editor.tokenColorCustomizations"."comments" = "#999999";
+          "latex-workshop.formatting.latex" = "latexindent";
+          "latex-workshop.latex.autoBuild.run" = "never";
         };
       };
     };

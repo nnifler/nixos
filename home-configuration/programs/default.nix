@@ -2,6 +2,7 @@
   config,
   pkgs,
   lib,
+  pkgs-unstable,
   ...
 }:
 with lib;
@@ -56,8 +57,9 @@ in
       obsidian
       texliveFull
       gnupg
-      discord
+      pkgs-unstable.discord
       inkscape
+      gimp
     ];
   };
 }
